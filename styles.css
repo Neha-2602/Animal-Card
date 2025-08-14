@@ -1,0 +1,40 @@
+/* add your CSS here */
+.card {
+  width: 300px;
+  border: 1px solid lightgray;
+  padding: 10px;
+  box-shadow: 5px 5px lightgray;
+  background-color: aliceblue;
+}
+
+img {
+  width: 300px;
+  height: 200px;
+}
+
+h3 {
+  font-size: 20pt;
+  font-weight: bold;
+}
+
+.box {
+  width: 280px;
+  border: 1px solid lightgray;
+  padding: 10px;
+}
+
+.fact {
+  font-style: italic;
+}
+
+span {
+  font-weight: bold;
+}
+
+li {
+  list-style: none;
+}
+
+ul {
+  padding-left: 0;
+}
